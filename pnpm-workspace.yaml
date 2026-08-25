@@ -1,0 +1,4 @@
+packages:
+  - joseph-xu-resume
+allowBuilds:
+  react-vertical-timeline-component: false

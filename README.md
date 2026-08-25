@@ -1,6 +1,6 @@
 # jsxu-portfolio
 
-Joseph Xu 的个人项目 monorepo，基于 npm workspaces 管理。
+Joseph Xu 的个人项目 monorepo，基于 pnpm workspaces 管理。
 
 ## 项目列表
 
@@ -11,47 +11,47 @@ Joseph Xu 的个人项目 monorepo，基于 npm workspaces 管理。
 ## 环境要求
 
 - Node.js >= 20
-- npm >= 10（自带 workspaces 支持）
+- pnpm >= 9
 
 ## 快速开始
 
-在**仓库根目录**执行（依赖统一安装、提升到根 `node_modules`）：
+在**仓库根目录**执行：
 
 ```bash
-npm install
+pnpm install
 ```
 
 启动简历站点的开发服务器：
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 构建与本地预览：
 
 ```bash
-npm run build
-npm run preview
+pnpm build
+pnpm preview
 ```
 
 构建所有工作区项目：
 
 ```bash
-npm run build:all
+pnpm build:all
 ```
 
 ## 目录结构
 
 ```
 jsxu-portfolio/
-├── package.json          # 根配置：workspaces 与统一脚本
-├── .npmrc                # legacy-peer-deps（个别旧依赖尚未声明 React 19 peer 支持）
+├── package.json          # 根配置：统一脚本
+├── pnpm-workspace.yaml   # 工作区声明
 ├── joseph-xu-resume/     # 简历 / 作品集站点（工作区之一）
-└── ...                   # 未来的新项目在此平级新增，并加入 workspaces
+└── ...                   # 未来的新项目在此平级新增，并加入 pnpm-workspace.yaml
 ```
 
 ## 新增项目
 
 1. 在根目录下创建新项目目录（含自己的 `package.json`）
-2. 把目录名加入根 `package.json` 的 `workspaces` 数组
-3. 根目录重新执行 `npm install`
+2. 把目录名加入 `pnpm-workspace.yaml` 的 `packages` 列表
+3. 根目录重新执行 `pnpm install`

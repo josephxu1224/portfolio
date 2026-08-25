@@ -3,7 +3,7 @@
   "configurations": [
     {
       "name": "joseph-xu-resume",
-      "runtimeExecutable": "npm",
+      "runtimeExecutable": "pnpm",
       "runtimeArgs": ["run", "dev"],
       "cwd": "joseph-xu-resume",
       "port": 5173

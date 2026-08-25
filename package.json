@@ -3,14 +3,12 @@
   "private": true,
   "version": "0.0.0",
   "description": "Joseph Xu's personal projects monorepo",
-  "workspaces": [
-    "joseph-xu-resume"
-  ],
+  "packageManager": "pnpm@11.7.0",
   "scripts": {
-    "dev": "npm run dev -w joseph-xu-resume",
-    "build": "npm run build -w joseph-xu-resume",
-    "preview": "npm run preview -w joseph-xu-resume",
-    "build:all": "npm run build --workspaces --if-present"
+    "dev": "pnpm --filter joseph-xu-resume dev",
+    "build": "pnpm --filter joseph-xu-resume build",
+    "preview": "pnpm --filter joseph-xu-resume preview",
+    "build:all": "pnpm -r build"
   },
   "engines": {
     "node": ">=20"
